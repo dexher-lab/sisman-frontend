@@ -10,7 +10,8 @@
       "@features/*": ["src/app/features/*"],
       "@layouts/*": ["src/app/layouts/*"],
       "@store/*": ["src/app/store/*"],
-      "@theme/*": ["src/app/theme/*"]
+      "@theme/*": ["src/app/theme/*"],
+      "@environments/*": ["src/environments/*"]
     },
     "strict": true,
     "noImplicitOverride": true,
