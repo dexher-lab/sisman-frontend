@@ -1,0 +1,15 @@
+.layout-container {
+  min-height: 100vh;
+}
+
+.layout-header {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.layout-content {
+  padding: 2rem;
+}
